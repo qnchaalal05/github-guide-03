@@ -23,3 +23,8 @@ Our goal is to learn how to use GitHub and understand its main features through 
 - Understand GitHub collaboration.
 - Learn version control basics.
 - Practice teamwork and project management.
+  ## Glossary
+
+This section contains definitions of important Git and GitHub terms.
+
+For the full glossary, see [add_glossary.md](add_glossary.md).
